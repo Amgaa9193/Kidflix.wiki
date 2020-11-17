@@ -25,8 +25,8 @@
 | `year`        |   string  | null: false                  |
 | `genre`       |   string  | null: false, indexed         |
 | `rating`      |  integer  | null: false                  |
-| `created_at` |    date   | null: false                  |
-| `updated_at`  |    date   | null: false                  |
+| `created_at` |    datetime   | null: false                  |
+| `updated_at`  |    datetime   | null: false                  |
 
 * index on `genre`
 
@@ -41,8 +41,8 @@
 | `id`          |  integer  | null: false |
 | `user_id` |  integer  | null: false |
 | `movie_id`     |  integer  | null: false |
-| `created_at`  |    date   | null: false |
-| `updated_at`  |    date   | null: false |
+| `created_at`  |    datetime   | null: false |
+| `updated_at`  |    datetime   | null: false |
 
 * `movie_id` references `Movies`
 * `user_id` references `Users`
