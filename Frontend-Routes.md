@@ -3,7 +3,7 @@
 * `/browse`
   -`HomePage`
 
-* `/login`
+* `/signin`
   -`sessionForm`
 
 * `/signup`
