@@ -3,11 +3,11 @@
 * `/`
   * `emailContainer`
 
-* `/signin`
-  * `sessionContainer`
-
 * `/signup`
   * `passwordContainer`
+
+* `/signin`
+  * `sessionContainer`
 
 * `/browse`
   * `browseContainer`
