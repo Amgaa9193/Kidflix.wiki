@@ -16,13 +16,13 @@
 
     movies: {
          1: {
-          id: 1
+          id: 1,
           title: "The Hobbit: An Unexpected Journey",
           genreIds: [1,2],
           rating: 9
          },
          2: {
-          id: 2
+          id: 2,
           title: "The Hobbit: The Battle of the Five Armies",
           genreIds: [1,2],
           rating: 9
