@@ -10,7 +10,7 @@
   * `sessionContainer`
 
 * `/browse`
-  * `browseContainer`
+  * `moviesindexContainer`
 
 * `/browse/watch/?:movie_id`
   * `movieshowContainer`
