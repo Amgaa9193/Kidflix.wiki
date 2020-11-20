@@ -1,19 +1,22 @@
 ## Frontend Routes 
 
-* `/browse`
-  -`HomePage`
+* `/`
+  * `emailContainer`
 
 * `/signin`
-  -`sessionForm`
+  * `sessionContainer`
 
 * `/signup`
-  -`userForm`
+  * `passwordContainer`
 
-* `/signup/password?locale=en-US`
-  -`passwordForm`
+* `/browse`
+  * `browseContainer`
 
 * `/browse/my-list`
-  -`myListIndex`
+  * `mylistContainer`
 
-* `/browse/my-list?jbv=81038963`
-  -`MovieShow`
+* `/browse/wathc/?jbv:movie_id`
+  * `movieinfoContainer`
+
+* `/browse/watch/?:movie_id`
+  * `movieshowContainer`
