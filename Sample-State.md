@@ -18,12 +18,16 @@
          1: {
           id: 1,
           title: "The Hobbit: An Unexpected Journey",
+          description: "He goes on adventure",
+          duration: 3hours,
           genreIds: [1,2],
           rating: 9
          },
          2: {
           id: 2,
           title: "The Hobbit: The Battle of the Five Armies",
+          description: "He is still on adventure",
+          duration: 3hours,
           genreIds: [1,2],
           rating: 9
          }
