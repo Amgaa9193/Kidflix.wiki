@@ -18,14 +18,14 @@
          1: {
           id: 1
           title: "The Hobbit: An Unexpected Journey",
-          year: "2012",
-          genreIds: [1,2]
+          genreIds: [1,2],
+          rating: 9
          },
          2: {
           id: 2
           title: "The Hobbit: The Battle of the Five Armies",
-          year: "2014",
-          genreIds: [1,2]
+          genreIds: [1,2],
+          rating: 9
          }
     },
 
@@ -46,6 +46,6 @@
 
    session: { currentUserId: 1 },
 
-   ui: {loading, modal for movie trailer or short info}
+   ui: {email: "amgaa@mail,com"}
 
 }
