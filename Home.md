@@ -1,6 +1,6 @@
-Welcome to the Netflex wiki!
+Welcome to the KIDFLIX wiki!
 
-# Netflex Design Documents 
+# KIDFLIX Design Documents 
 
 * [MVP List](https://github.com/Amgaa9193/Netflex/wiki/MVP-List)
 * [Schema](https://github.com/Amgaa9193/Netflex/wiki/Schema)
