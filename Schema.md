@@ -22,12 +22,12 @@
 |-------------|-----------|:----------------------------:|
 | `id`          |  integer  | null: false                  |
 | `title`       |   string  | null: false                  |
-| `year`        |   string  | null: false                  |
 | `genre`       |   string  | null: false, indexed         |
 | `rating`      |  integer  | null: false                  |
 | `created_at` |    datetime   | null: false                  |
 | `updated_at`  |    datetime   | null: false                  |
 
+* index on `title`
 * index on `genre`
 
 
