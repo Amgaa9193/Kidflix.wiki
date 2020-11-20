@@ -21,7 +21,7 @@
 | column_name | data type |            options           |
 |-------------|-----------|:----------------------------:|
 | `id`          |  integer  | null: false                  |
-| `title`       |   string  | null: false                  |
+| `title`       |   string  | null: false, indexed         |
 | `genre`       |   string  | null: false, indexed         |
 | `rating`      |  integer  | null: false                  |
 | `created_at` |    datetime   | null: false                  |
