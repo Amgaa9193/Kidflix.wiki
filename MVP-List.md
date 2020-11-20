@@ -1,5 +1,5 @@
 # MVP List
-Netflex, a Netflix clone, is a streaming service application that allows you to watch your choice of movies or TV shows anywhere, any time. 
+Kidflix, a Netflix clone, is a streaming service application that allows you to watch your choice of movies or TV shows anywhere, any time. 
 
 
 ***
