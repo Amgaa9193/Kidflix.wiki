@@ -21,7 +21,7 @@
           description: "He goes on adventure",
           duration: 3hours,
           genreIds: [1,2],
-          rating: 9
+          rating: TV-Y
          },
          2: {
           id: 2,
@@ -29,7 +29,7 @@
           description: "He is still on adventure",
           duration: 3hours,
           genreIds: [1,2],
-          rating: 9
+          rating: PG
          }
     },
 
