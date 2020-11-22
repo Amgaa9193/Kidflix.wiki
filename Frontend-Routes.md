@@ -12,7 +12,7 @@
 * `/browse`
   * `moviesindexContainer`
 
-* `/browse/watch/?:movie_id`
+* `/watch/?:movie_id`
   * `movieshowContainer`
 
 * `/browse/my-list`
