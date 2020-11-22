@@ -19,11 +19,11 @@ Kidflix, a Netflix clone, is a streaming service application that allows you to 
 
 ### 4. Genres (11/22 - 11/23 2days)
 
-* Sci-Fi
-* Fantasy
-* Adventure
-* Superheroes
 * Action
+* Education
+* Social Skills
+* Adventure
+* She Does It Her Way
 
 ### 5. Search (11/24 1day)
 * Member can search for movies by theit title and genre.
