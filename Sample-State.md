@@ -34,7 +34,7 @@
    genres: {
            1: { 
             id: 1,
-            name: Sci-Fi
+            name: Sci-Fi,
             movieIds: [1,2,3]
            }
    }
