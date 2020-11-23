@@ -37,8 +37,6 @@
             name: Sci-Fi,
             movieIds: [1,2,3]
            }
-   }
-
   },
 
   errors: {
