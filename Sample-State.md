@@ -17,18 +17,16 @@
     movies: {
          1: {
           id: 1,
-          title: "The Hobbit: An Unexpected Journey",
-          description: "He goes on adventure",
-          duration: 3hours,
-          genreIds: [1,2],
+          title: "True and The Rainbow Kingdom",
+          description: "True and her friend Bartleby the cat goes on their next adventure.",
+          duration: 0.47,
           rating: TV-Y
          },
          2: {
           id: 2,
-          title: "The Hobbit: The Battle of the Five Armies",
-          description: "He is still on adventure",
-          duration: 3hours,
-          genreIds: [1,2],
+          title: "StarBeam",
+          description: "StarBeam saves the day and stoppes the trouble with bubbles.",
+          duration: 1.47,
           rating: PG
          }
     },
@@ -44,12 +42,21 @@
   },
 
   errors: {
-    login: ["Invalid Credentials"],
+    session: ["Invalid Credentials"],
   },
 
 
-   session: { currentUserId: 1 },
+  session: { 
+          currentUserId: {
+          id: 17
+          email: "demoUser@yahoo.com"                       
+          } 
+          
+  },
 
-   ui: {email: "amgaa@mail,com"}
+  ui: {
+       email: "amgaa@mail,com"
+       modals: 'info'
+      }
 
 }
