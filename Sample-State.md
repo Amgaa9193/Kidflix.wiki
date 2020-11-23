@@ -9,7 +9,7 @@
        },
         2: {
           id: 2,
-          email: "test2@yahoo.com",
+          title: "test2@yahoo.com",
           movieIds: [2]
        }
     },
