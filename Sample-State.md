@@ -35,7 +35,7 @@
            1: { 
             id: 1,
             name: Sci-Fi
-            movieIds: {[1,2,3]}
+            movieIds: [1,2,3]
            }
    }
 
