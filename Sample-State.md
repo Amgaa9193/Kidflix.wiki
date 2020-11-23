@@ -48,15 +48,15 @@
 
   session: { 
           currentUserId: {
-          id: 17
+          id: 17,
           email: "demoUser@yahoo.com"                       
           } 
           
   },
 
   ui: {
-       email: "amgaa@mail,com"
-       modals: 'info'
+       email: {"amgaa@mail,com"},
+       modals: {'info'}
       }
 
 }
