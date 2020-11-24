@@ -31,8 +31,8 @@ Kidflix, a Netflix clone, is a streaming service application that allows you to 
 
 ### 6. Mylist-CRUD (11/25-11/26 2days)
 * When user creates an account Mylist gets created.
-* Member can read(browse) their Mylist.
-* Member can update thier Mylist by adding new movies.
-* Member can delete movies from thier Mylist.
+* Only the user can see their own MyList.
+* Member can update thier Mylist by adding new movies from browse page or genre show page.
+* Member can remove movies from thier Mylist.
 
 ### 7. Production README (11/27/2020 1day)
