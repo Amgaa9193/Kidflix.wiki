@@ -11,7 +11,7 @@
         2: {
           id: 2,
           title: "test2@yahoo.com",
-          movieIds: [2]
+          movieIds: [2],
           mylistMovieIds: [1,2]
        }
     },
