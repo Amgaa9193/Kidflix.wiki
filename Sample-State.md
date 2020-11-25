@@ -5,12 +5,14 @@
         1: {
           id: 1,
           email: "test1@gmail.com",
-          movieIds: [1]
+          movieIds: [1],
+          mylistMovieIds: [1,2]
        },
         2: {
           id: 2,
           title: "test2@yahoo.com",
           movieIds: [2]
+          mylistMovieIds: [1,2]
        }
     },
 
